@@ -14,7 +14,7 @@ rong-lua-esp1/
 │   ├── highlight.html      # Trang video YouTube Highlights
 │   └── thanh_tich.html     # Trang lịch sử & thành tích giải đấu
 └── assets/                 # Tài nguyên đa phương tiện
-    ├── audio/              # Nhạc nền (aot.mp3)
+    ├── audio/              # Nhạc nền (who-i-am.mp3)
     └── images/             # Logo, ảnh thành viên và bằng chứng giải đấu
 ```
 
